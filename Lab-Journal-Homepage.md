@@ -1,4 +1,4 @@
-This is where I will be posting periodic updates to this project. Some things that may be found in this wiki are:\
+This is where I will be posting periodic updates to this project. Some things that may be found in this wiki are:
 1. Plots
 2. Figures
 3. Tables
