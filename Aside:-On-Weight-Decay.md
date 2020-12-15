@@ -1,0 +1,7 @@
+![resnet50_l2_hyp](https://user-images.githubusercontent.com/43583679/102272326-95b90000-3eee-11eb-80a0-13883400ed32.PNG)\
+*Figure 1: Searching for weight decays using ResNet50 for 5 epochs with a learning rate of 1e-5*
+
+![resnet50_l2comp_err](https://user-images.githubusercontent.com/43583679/102271631-a3ba5100-3eed-11eb-83b5-9b4417a66ee9.png)\
+*Figure 2: Test error rate of ResNet50 on CIFAR-100 without weight decay (red) and with weight decay (green)*
+***
+Before investigating learning rate schedulers, I decided to look at weight decay which I indicate with the variable `L2`. From my optimization procedure in figure 1 for weight decay, I select a value of `3e-2`, and I use `L2=3e-2` to denote this. In figure 2, I learn a model without weight decay `[No L2]` and with weight decay `[L2 = 3e-2]` and plot the error rate against the iteration number. I found that the weight decayed model tracked the non-decayed model relatively well until about iteration `1000`. At this point, I actually started to see the model begin to overfit in comparison to the vanilla, non-decayed model. I don't want to rule out weight decay just yet though. I'll experiment with a scheduler both with and without L2 regularization.
