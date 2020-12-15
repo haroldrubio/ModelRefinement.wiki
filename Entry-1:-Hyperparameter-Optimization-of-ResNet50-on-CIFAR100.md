@@ -8,5 +8,4 @@ Something to note here though, is that the findings from 1 epoch were not genera
 
 ***
 
-What I will try next is: **(1)** learning ResNet50 architectures with vanilla Adam and compare it with **(2)** Adam with a scheduler that rapidly reduce the learning rate by about a factor of 10 within the first 5 epochs.\
-After performing this, I will fit a final ResNet50 and investigate whether or not regularization is needed.
+What I will try next is: **(1)** learning a ResNet50 model with vanilla Adam and compare it with **(2)** Adam with a scheduler that rapidly reduce the learning rate by about a factor of 10 within the first 5 epochs.\
